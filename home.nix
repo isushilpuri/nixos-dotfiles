@@ -74,6 +74,7 @@ in
     guvcview
     google-chrome
     kdePackages.kdenlive
+    audacity
     discord
     localsend
     motrix-next
