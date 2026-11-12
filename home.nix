@@ -51,8 +51,6 @@ in
     mpv
     zed-editor-fhs
     claude-code
-    codex
-    antigravity-ide
     python314
     uv
     rustup
@@ -70,6 +68,7 @@ in
     qimgv
     gthumb
     corefonts
+    google-fonts
     vista-fonts
     guvcview
     google-chrome
