@@ -51,6 +51,7 @@ in
     mpv
     zed-editor-fhs
     claude-code
+    librewolf
     python314
     uv
     rustup
