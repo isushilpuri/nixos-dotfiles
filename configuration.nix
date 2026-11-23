@@ -149,6 +149,11 @@
 
   programs.zsh.enable = true;
 
+  programs.appimage = {
+    enable = true;
+    binfmt = true;
+  };
+
   virtualisation = {
     containers.enable = true;
     podman = {
