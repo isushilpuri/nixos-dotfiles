@@ -124,6 +124,10 @@ in
     EDITOR = "nvim";
   };
 
+  home.sessionPath = [
+    "${config.home.homeDirectory}/.cap/bin"
+  ];
+
   programs.bash = {
     enable = true;
     shellAliases = {
