@@ -45,6 +45,7 @@ in
     unzip
     foliate
     ffmpeg-full
+    rubberband
     proton-vpn
     keepassxc
     gnumake
