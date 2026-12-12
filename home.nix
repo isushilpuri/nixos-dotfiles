@@ -46,6 +46,7 @@ in
     foliate
     ffmpeg-full
     rubberband
+    espeak-ng
     proton-vpn
     keepassxc
     gnumake
