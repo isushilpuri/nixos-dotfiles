@@ -56,6 +56,7 @@ in
     librewolf
     python314
     uv
+    yt-dlp
     rustup
     obsidian
     docker
