@@ -12,7 +12,7 @@
     loader.efi.canTouchEfiVariables = true;
     
     consoleLogLevel = 3;
-    initrd.verbose = false;
+    # initrd.verbose = false;
     # Early KMS: load the Intel GPU driver in the initrd so plymouth starts on
     # the real display instead of simpledrm and doesn't get torn down mid-boot.
     initrd.kernelModules = [ "i915" ];
